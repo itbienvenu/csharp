@@ -1,0 +1,14 @@
+/home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/bin/Debug/net8.0/dsa
+/home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/bin/Debug/net8.0/dsa.deps.json
+/home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/bin/Debug/net8.0/dsa.runtimeconfig.json
+/home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/bin/Debug/net8.0/dsa.dll
+/home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/bin/Debug/net8.0/dsa.pdb
+/home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/obj/Debug/net8.0/dsa.GeneratedMSBuildEditorConfig.editorconfig
+/home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/obj/Debug/net8.0/dsa.AssemblyInfoInputs.cache
+/home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/obj/Debug/net8.0/dsa.AssemblyInfo.cs
+/home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/obj/Debug/net8.0/dsa.csproj.CoreCompileInputs.cache
+/home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/obj/Debug/net8.0/dsa.dll
+/home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/obj/Debug/net8.0/refint/dsa.dll
+/home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/obj/Debug/net8.0/dsa.pdb
+/home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/obj/Debug/net8.0/dsa.genruntimeconfig.cache
+/home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/obj/Debug/net8.0/ref/dsa.dll
