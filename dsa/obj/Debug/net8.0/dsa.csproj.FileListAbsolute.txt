@@ -12,3 +12,4 @@
 /home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/obj/Debug/net8.0/dsa.pdb
 /home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/obj/Debug/net8.0/dsa.genruntimeconfig.cache
 /home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/obj/Debug/net8.0/ref/dsa.dll
+/home/itbienvenu/Documents/mwimule/PROGRAMMING/C#/DSA/dsa/obj/Debug/net8.0/dsa.sourcelink.json
